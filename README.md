@@ -78,14 +78,14 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Stepway Trainings**](https://github.com/lohith895/Stepway_trainings) | Enterprise training platform — student onboarding & approval mail, enquiry capture with WhatsApp alerts, admin follow-up, single-command startup, PM2 cluster-safe crons | JavaScript · Java · Node.js · Shell |
-| [**GST Demo Portal**](https://github.com/lohith895/gst_demo_portal) | Hands-on GST filing simulator for trainees — part of the Stepway suite (GST · Income Tax · E-Way Bill) with a full deployment runbook | JavaScript · Java · HTML/CSS |
-| [**AccountantsCareer.com**](https://github.com/lohith895/accounntantcareer) | Career & recruitment portal for the accounting industry — job listings, candidate & recruiter flows | Next.js · TypeScript · Prisma · MongoDB |
-| [**AI Face Attendance**](https://github.com/lohith895/Attendance-frontend-) · [API](https://github.com/lohith895/Attendance-backend) | Facial-recognition attendance system — YOLOv8 face detection, configurable match threshold, SMS logs, dashboard UI | FastAPI · YOLOv8 · React · TypeScript · Supabase |
+| [**Stepway Trainings**](https://github.com/lohith895/Stepway_trainings) · [🌐 Live](http://stepwaytrainings.com/) | Enterprise training platform — student onboarding & approval mail, enquiry capture with WhatsApp alerts, admin follow-up, single-command startup, PM2 cluster-safe crons | JavaScript · Java · Node.js · Shell |
+| [**GST Demo Portal**](https://github.com/lohith895/gst_demo_portal) · [🌐 Live](http://169.58.11.139/) | Hands-on GST filing simulator for trainees — part of the Stepway suite (GST · Income Tax · E-Way Bill) with a full deployment runbook | JavaScript · Java · HTML/CSS |
+| [**AccountantsCareer.com**](https://github.com/lohith895/accounntantcareer) · [🌐 Live](https://accountantscareer.com/) | Career & recruitment portal for the accounting industry — job listings, candidate & recruiter flows | Next.js · TypeScript · Prisma · MongoDB |
+| [**AI Face Attendance**](https://github.com/lohith895/Attendance-frontend-) · [API](https://github.com/lohith895/Attendance-backend) · [🌐 Live](http://attendai.support/) | Facial-recognition attendance system — YOLOv8 face detection, configurable match threshold, SMS logs, dashboard UI | FastAPI · YOLOv8 · React · TypeScript · Supabase |
 | [**Hospital Management System**](https://github.com/lohith895/hms-frontend) · [Backend](https://github.com/lohith895/hms_backend) | Full HMS — patients, doctors, appointments, plus a Python AI micro-service | Java · Spring Boot · TypeScript · Python |
-| [**Developer Portfolio**](https://github.com/lohith895/developer-portfolio) | Animated personal portfolio — [live](https://alohith-portfolio.vercel.app/) | React · Vite · Tailwind · Framer Motion |
+| [**Developer Portfolio**](https://github.com/lohith895/developer-portfolio) · [🌐 Live](https://alohith-portfolio.vercel.app/) | Animated personal portfolio with resume, projects & contact | React · Vite · Tailwind · Framer Motion |
 | [**Fuel Efficiency Prediction**](https://github.com/lohith895/Fuel-Efficiency-Prediction) | MPG prediction on UCI Auto MPG — Linear Regression, Random Forest, XGBoost & a Keras deep-learning regressor compared | Python · scikit-learn · XGBoost · Keras |
-| [**ShopEase**](https://github.com/lohith895/shopease) | Lightweight storefront with customer creation — [live](https://shopease-ten-eta.vercel.app) | HTML · CSS · JavaScript |
+| [**ShopEase**](https://github.com/lohith895/shopease) · [🌐 Live](https://shopease-ten-eta.vercel.app) | Lightweight storefront with customer creation | HTML · CSS · JavaScript |
 
 ---
 
