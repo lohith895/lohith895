@@ -1,9 +1,9 @@
 <!-- Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:2f81f7&height=190&section=header&text=Lohith%20Venkata%20Guptha&fontSize=42&fontColor=e6edf3&fontAlignY=36&desc=Full-Stack%20Software%20Engineer&descSize=18&descAlignY=58&descColor=8b949e" alt="header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,40:1f6feb,100:a371f7&height=280&section=header&text=Lohith%20Venkata%20Guptha&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=twinkling&stroke=58a6ff&strokeWidth=1&desc=Full-Stack%20Engineer%20%E2%80%A2%20Builder%20%E2%80%A2%20Shipper&descSize=20&descAlignY=60&descColor=c9d1d9" alt="header"/>
 
 <div align="center">
 
-<a href="https://alohith-portfolio.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=I+build+and+ship+production+web+apps+end+to+end;Java+%C2%B7+Spring+Boot+%C2%B7+React+%C2%B7+Node.js+%C2%B7+MongoDB;6+live+products+in+production;Open+to+Software+Developer+roles" alt="Typing SVG"/></a>
+<a href="https://alohith-portfolio.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=800&color=A371F7&center=true&vCenter=true&width=700&height=45&lines=I+build+and+ship+production+web+apps+end+to+end;Java+%C2%B7+Spring+Boot+%C2%B7+React+%C2%B7+Node.js+%C2%B7+MongoDB;6+live+products+in+production;Open+to+Software+Developer+roles" alt="Typing SVG"/></a>
 
 <a href="https://alohith-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://leetcode.com/u/A_LOHITH_VENKATA_GUPTHA/"><img src="https://img.shields.io/badge/LeetCode-0d1117?style=flat&logo=leetcode&logoColor=FFA116" alt="LeetCode"/></a>
@@ -107,4 +107,4 @@ looking_for: Software Developer · Full-Stack · Backend Engineer roles
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2f81f7,50:161b22,100:0d1117&height=110&section=footer" alt="footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:a371f7,60:1f6feb,100:0d1117&height=120&section=footer&animation=fadeIn" alt="footer"/>
