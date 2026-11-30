@@ -1,5 +1,5 @@
 <!-- Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,40:1f6feb,100:a371f7&height=280&section=header&text=Lohith%20Venkata%20Guptha&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=twinkling&stroke=58a6ff&strokeWidth=1&desc=Full-Stack%20Engineer%20%E2%80%A2%20Builder%20%E2%80%A2%20Shipper&descSize=20&descAlignY=60&descColor=c9d1d9" alt="header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:1f6feb,70:a371f7,100:f778ba&height=250&section=header&text=Lohith%20Venkata%20Guptha&fontSize=54&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=Full-Stack%20Engineer%20%E2%80%A2%20Builder%20%E2%80%A2%20Shipper&descSize=20&descAlignY=56&descColor=e6edf3" alt="header"/>
 
 <div align="center">
 
@@ -107,4 +107,4 @@ looking_for: Software Developer · Full-Stack · Backend Engineer roles
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:a371f7,60:1f6feb,100:0d1117&height=120&section=footer&animation=fadeIn" alt="footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f778ba,30:a371f7,65:1f6feb,100:0d1117&height=120&section=footer" alt="footer"/>
