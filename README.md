@@ -20,6 +20,18 @@
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### 🏛️ DGP Financial Dashboard <sub>· current work at GNCS</sub>
+Financial command centre for the **Andhra Pradesh Police (DGP Office)** — live Tally Prime data from 26 districts and units, synced via custom TDL/XML queries into an in-memory cache. KPI statements, cash & bank, stock valuation, unit benchmarking, multi-level drilldowns, a 7-module forensic audit suite, asset and fuel-station registries, RBAC with district-level data isolation and Argon2 auth.
+
+`Node.js` `Express` `React 18` `MongoDB` `Tally Prime TDL` `Chart.js` `Playwright`
+
+[Code](https://github.com/lohith895/dgp_dashboard)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎓 Stepway Trainings
@@ -129,17 +141,7 @@ Animated portfolio with resume and projects.
 
 ## 🛰️ Career orbit
 
-```diff
-+ 2026 Sep → now   Software Engineer · GNCS Private Limited
-                   Enterprise financial dashboard · live Tally (TDL) integration
-                   Also built: Stepway Trainings suite · GST Demo Portal · AccountantsCareer.com
-
-+ 2026 Feb → Aug   Trainee Software Engineer · B2B Infotech Pvt. Ltd.
-                   ShopAtB2B · OTP/auth hardening · RBAC staff access
-                   Merchant settlement & GST invoicing · Razorpay payouts · Flutter app
-
-+ 2022 → 2026      B.Tech, Computer Science (AI) · PSCMRCET
-```
+<img width="100%" src="./assets/career.svg" alt="Career orbit: 2026 Sep to now, Software Engineer at GNCS Private Limited. 2026 Feb to Aug, Trainee Software Engineer at B2B Infotech. 2022 to 2026, B.Tech Computer Science (AI) at PSCMRCET."/>
 
 <br/>
 
