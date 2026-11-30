@@ -81,10 +81,10 @@
 | [**Stepway Trainings**](https://github.com/lohith895/Stepway_trainings) | Enterprise training platform — student onboarding & approval mail, enquiry capture with WhatsApp alerts, admin follow-up, single-command startup, PM2 cluster-safe crons | JavaScript · Java · Node.js · Shell |
 | [**GST Demo Portal**](https://github.com/lohith895/gst_demo_portal) | Hands-on GST filing simulator for trainees — part of the Stepway suite (GST · Income Tax · E-Way Bill) with a full deployment runbook | JavaScript · Java · HTML/CSS |
 | [**AccountantsCareer.com**](https://github.com/lohith895/accounntantcareer) | Career & recruitment portal for the accounting industry — job listings, candidate & recruiter flows | Next.js · TypeScript · Prisma · MongoDB |
-| [**AI Face Attendance**](https://github.com/lohith895/Attendance-frontend-) · [API](https://github.com/lohith895/Attendance-backend) | Facial-recognition attendance system — YOLOv8 face detection, configurable match threshold, SMS logs, dashboard UI | Python · TypeScript · React · Supabase |
+| [**AI Face Attendance**](https://github.com/lohith895/Attendance-frontend-) · [API](https://github.com/lohith895/Attendance-backend) | Facial-recognition attendance system — YOLOv8 face detection, configurable match threshold, SMS logs, dashboard UI | FastAPI · YOLOv8 · React · TypeScript · Supabase |
 | [**Hospital Management System**](https://github.com/lohith895/hms-frontend) · [Backend](https://github.com/lohith895/hms_backend) | Full HMS — patients, doctors, appointments, plus a Python AI micro-service | Java · Spring Boot · TypeScript · Python |
 | [**Developer Portfolio**](https://github.com/lohith895/developer-portfolio) | Animated personal portfolio — [live](https://alohith-portfolio.vercel.app/) | React · Vite · Tailwind · Framer Motion |
-| [**Fuel Efficiency Prediction**](https://github.com/lohith895/Fuel-Efficiency-Prediction) | ML regression study — Linear Regression baseline vs Random Forest | Python · scikit-learn · Jupyter |
+| [**Fuel Efficiency Prediction**](https://github.com/lohith895/Fuel-Efficiency-Prediction) | MPG prediction on UCI Auto MPG — Linear Regression, Random Forest, XGBoost & a Keras deep-learning regressor compared | Python · scikit-learn · XGBoost · Keras |
 | [**ShopEase**](https://github.com/lohith895/shopease) | Lightweight storefront with customer creation — [live](https://shopease-ten-eta.vercel.app) | HTML · CSS · JavaScript |
 
 ---
