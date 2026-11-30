@@ -108,7 +108,7 @@ Animated portfolio with resume and projects.
 <div align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=lohith895&show_icons=true&hide_border=true&count_private=true&bg_color=0b0f19&title_color=f778ba&icon_color=a371f7&text_color=c9d1d9&ring_color=a371f7" alt="GitHub stats"/>
   <img width="49%" src="https://streak-stats.demolab.com?user=lohith895&hide_border=true&background=0b0f19&ring=a371f7&fire=f778ba&currStreakLabel=f778ba&sideLabels=c9d1d9&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e&stroke=30363d" alt="Streak"/>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=lohith895&bg_color=0b0f19&color=c9d1d9&line=a371f7&point=f778ba&area=true&area_color=a371f7&hide_border=true&title_color=f778ba&custom_title=Contribution%20activity" alt="Activity graph"/>
+  <img width="100%" src="./assets/activity.svg" alt="Contribution activity graph"/>
 </div>
 
 ### 🧊 Contributions in 3D
@@ -148,12 +148,4 @@ Animated portfolio with resume and projects.
   <img width="100%" alt="Contribution snake" src="./dist/github-snake.svg"/>
 </picture>
 
-<div align="center">
-
-### Hiring for a Software Developer, Full-Stack or Backend role? Let's build something.
-
-<a href="https://alohith-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Resume_·_Projects_·_Contact-a371f7?style=for-the-badge&logo=rocket&logoColor=white" alt="Portfolio"/></a>
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f778ba,30:a371f7,65:1f6feb,100:0d1117&height=120&section=footer" alt="footer"/>
+<a href="https://alohith-portfolio.vercel.app/"><img width="100%" src="./assets/footer.svg" alt="Hiring for a Software Developer, Full-Stack or Backend role? Let's build something. Resume · Projects · Contact"/></a>
