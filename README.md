@@ -1,109 +1,158 @@
-<!-- Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:1f6feb,70:a371f7,100:f778ba&height=250&section=header&text=Lohith%20Venkata%20Guptha&fontSize=54&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=Full-Stack%20Engineer%20%E2%80%A2%20Builder%20%E2%80%A2%20Shipper&descSize=20&descAlignY=56&descColor=e6edf3" alt="header"/>
+<a href="https://alohith-portfolio.vercel.app/"><img width="100%" src="./assets/hero.svg" alt="Lohith Venkata Guptha — Full-Stack Software Engineer"/></a>
 
 <div align="center">
 
-<a href="https://alohith-portfolio.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=800&color=A371F7&center=true&vCenter=true&width=700&height=45&lines=I+build+and+ship+production+web+apps+end+to+end;Java+%C2%B7+Spring+Boot+%C2%B7+React+%C2%B7+Node.js+%C2%B7+MongoDB;6+live+products+in+production;Open+to+Software+Developer+roles" alt="Typing SVG"/></a>
-
-<a href="https://alohith-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://leetcode.com/u/A_LOHITH_VENKATA_GUPTHA/"><img src="https://img.shields.io/badge/LeetCode-0d1117?style=flat&logo=leetcode&logoColor=FFA116" alt="LeetCode"/></a>
-<img src="https://img.shields.io/badge/Vijayawada,_India-0d1117?style=flat&logo=googlemaps&logoColor=58A6FF" alt="Location"/>
-<img src="https://img.shields.io/badge/Open_to_SDE_roles-0d1117?style=flat&logo=github&logoColor=3FB950" alt="Open to work"/>
+<a href="https://alohith-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://leetcode.com/u/A_LOHITH_VENKATA_GUPTHA/"><img src="https://img.shields.io/badge/LeetCode-7c4dd6?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
+<img src="https://img.shields.io/badge/Vijayawada,_IN-a371f7?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
+<img src="https://img.shields.io/badge/Open_to_SDE_roles-f778ba?style=for-the-badge&logo=github&logoColor=white" alt="Open to work"/>
+<img src="https://komarev.com/ghpvc/?username=lohith895&style=for-the-badge&color=3fb950&label=VIEWS" alt="Profile views"/>
 
 </div>
 
 <br/>
 
-### `$ whoami`
-
-```yaml
-name:        Appala Lohith Venkata Guptha
-role:        Software Engineer @ GNCS Private Limited
-building:    Enterprise financial dashboard — React · Node.js · MongoDB · Tally TDL
-previously:  Trainee Software Engineer @ B2B Infotech — ShopAtB2B marketplace
-education:   B.Tech, Computer Science (AI) — PSCMRCET, 2022–2026
-domains:     [FinTech & GST, E-commerce & payments, HealthTech, Computer vision]
-looking_for: Software Developer · Full-Stack · Backend Engineer roles
-```
-
-### `$ cat how-i-work.md`
-
-> **End to end.** Schema → APIs (Spring Boot / Express) → UI (React / Next.js / Flutter) → Linux deploy with Nginx + PM2.<br/>
-> **Real business software.** GST filings, payment challans, Razorpay payouts, recruiter pipelines, student approvals — for real users.<br/>
-> **Security by default.** JWT with refresh tokens, RBAC, OTP flows, audit logs, secrets in env.<br/>
-> **Fast on new domains.** Learned GSTR-1/2B/3B, IMS and PMT-06 well enough to build trainer-grade simulators.
+<img width="100%" src="./assets/bio.svg" alt="whoami: Lohith, full-stack engineer from Vijayawada. Building an enterprise financial dashboard on live Tally data at GNCS. 6 products live, 9 projects, 2 companies. Open to SDE roles."/>
 
 <br/>
 
-### `$ ls ./shipped`
+## 🚀 Shipped to production
 
-| | Product | What it does | Stack | |
-|:-:|---|---|---|---|
-| 01 | **Stepway Trainings** | Training platform — onboarding, admin approvals, payment proofs, enquiry CRM with WhatsApp alerts, SSO into 3 practice portals | `React` `Spring Boot` `MongoDB` | [live](http://stepwaytrainings.com/) · [code](https://github.com/lohith895/Stepway_trainings) |
-| 02 | **GST Demo Portal** | Full GST simulator — registration, GSTR-1/2B/3B, IMS, challans, simulated net banking, live ledgers | `Java 25` `Spring Boot 4` `React 19` | [live](http://169.58.11.139/) · [code](https://github.com/lohith895/gst_demo_portal) |
-| 03 | **AccountantsCareer.com** | Accounting job portal — applicant, employer, HR and admin roles, ATS dashboard, payments | `Next.js 16` `Prisma` `Razorpay` | [live](https://accountantscareer.com/) · [code](https://github.com/lohith895/accounntantcareer) |
-| 04 | **AttendAI** | Face-recognition attendance — YOLOv8 detection, embedding matching, anti-spoofing | `FastAPI` `YOLOv8` `React` `Supabase` | [live](http://attendai.support/) · [ui](https://github.com/lohith895/Attendance-frontend-) · [api](https://github.com/lohith895/Attendance-backend) |
-| 05 | **ShopEase** | E-commerce store — cart, orders, payments, admin console, 8,000+ products | `Node.js` `Express` `MongoDB` | [live](https://shopease-ten-eta.vercel.app) · [code](https://github.com/lohith895/shopease) |
-| 06 | **Developer Portfolio** | Animated portfolio with resume and projects | `React` `Vite` `Framer Motion` | [live](https://alohith-portfolio.vercel.app/) · [code](https://github.com/lohith895/developer-portfolio) |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 Stepway Trainings
+Training platform — onboarding, approvals, payment proofs, enquiry CRM with WhatsApp alerts, SSO into 3 practice portals.
+
+`React` `Spring Boot` `MongoDB` `WhatsApp API`
+
+[**▶ Live**](http://stepwaytrainings.com/) · [Code](https://github.com/lohith895/Stepway_trainings)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧾 GST Demo Portal
+Full GST simulator — registration, GSTR-1/2B/3B, IMS, challans, simulated net banking, live ledgers.
+
+`Java 25` `Spring Boot 4` `React 19` `MongoDB`
+
+[**▶ Live**](http://169.58.11.139/) · [Code](https://github.com/lohith895/gst_demo_portal)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💼 AccountantsCareer.com
+Accounting-only job portal — applicant, employer, HR and admin roles, ATS dashboard, payments.
+
+`Next.js 16` `TypeScript` `Prisma` `Razorpay`
+
+[**▶ Live**](https://accountantscareer.com/) · [Code](https://github.com/lohith895/accounntantcareer)
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 AttendAI
+Face-recognition attendance — YOLOv8 detection, embedding matching, anti-spoofing, role dashboards.
+
+`FastAPI` `YOLOv8` `React` `Supabase`
+
+[**▶ Live**](http://attendai.support/) · [UI](https://github.com/lohith895/Attendance-frontend-) · [API](https://github.com/lohith895/Attendance-backend)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛍️ ShopEase
+E-commerce store — cart, orders, payments, admin console, 8,000+ product catalogue.
+
+`Node.js` `Express` `MongoDB`
+
+[**▶ Live**](https://shopease-ten-eta.vercel.app) · [Code](https://github.com/lohith895/shopease)
+
+</td>
+<td width="50%" valign="top">
+
+### 👨‍💻 Developer Portfolio
+Animated portfolio with resume and projects.
+
+`React` `Vite` `Tailwind` `Framer Motion`
+
+[**▶ Live**](https://alohith-portfolio.vercel.app/) · [Code](https://github.com/lohith895/developer-portfolio)
+
+</td>
+</tr>
+</table>
 
 <details>
-<summary><code>$ ls ./more</code> — HMS, ShopAtB2B, ML</summary>
+<summary><b>➕ More builds</b> — Hospital Management System · ShopAtB2B · ML</summary>
 <br/>
 
 | Project | Highlights | Stack |
 |---|---|---|
-| [Hospital Management System](https://github.com/lohith895/hms-frontend) · [api](https://github.com/lohith895/hms_backend) | 6 role portals, appointments, EMR, pharmacy, lab, billing & claims, WebSocket notifications, RAG chatbot | `Spring Boot` `PostgreSQL` `React` `FastAPI` |
-| [ShopAtB2B API](https://github.com/lohith895/backend) · [mobile](https://github.com/lohith895/Customer_app-) | Multi-vendor marketplace, English ↔ Telugu transliterated search, Socket.io tracking, Razorpay partner OAuth | `Node.js` `MongoDB` `Flutter` `Firebase` |
-| [Fuel Efficiency Prediction](https://github.com/lohith895/Fuel-Efficiency-Prediction) | 4 models on Auto MPG; best R² **0.90** (Random Forest) | `scikit-learn` `XGBoost` `Keras` |
+| 🏥 [Hospital Management System](https://github.com/lohith895/hms-frontend) · [API](https://github.com/lohith895/hms_backend) | 6 role portals, EMR, pharmacy, lab, billing & claims, WebSocket notifications, RAG chatbot | `Spring Boot` `PostgreSQL` `React` `FastAPI` |
+| 🛒 [ShopAtB2B API](https://github.com/lohith895/backend) · [Mobile](https://github.com/lohith895/Customer_app-) | Multi-vendor marketplace, English ↔ Telugu search, Socket.io tracking, Razorpay partner OAuth | `Node.js` `MongoDB` `Flutter` `Firebase` |
+| ⛽ [Fuel Efficiency Prediction](https://github.com/lohith895/Fuel-Efficiency-Prediction) | 4 models on Auto MPG; best R² **0.90** (Random Forest) | `scikit-learn` `XGBoost` `Keras` |
 
 </details>
 
 <br/>
 
-### `$ stack --list`
+## 📊 Dashboard
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,fastapi,python,ts,js,dart&theme=dark" alt="Languages & backend"/><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,vite,flutter&theme=dark" alt="Frontend & mobile"/><br/>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,prisma,supabase,firebase&theme=dark" alt="Data"/><br/>
-  <img src="https://skillicons.dev/icons?i=aws,linux,nginx,vercel,git,postman,tensorflow,sklearn&theme=dark" alt="Cloud, DevOps & ML"/>
-</p>
-
-<p align="center"><sub>also: Spring Security · WebSockets · PM2 · Playwright · YOLOv8 · RAG / LLMs · Razorpay · WhatsApp API</sub></p>
-
-<br/>
-
-### `$ git log --career`
-
-```diff
-+ 2026 Sep — now   Software Engineer · GNCS Private Limited
-                   Enterprise financial dashboard · live Tally (TDL) integration
-                   Also built: Stepway Trainings suite, GST Demo Portal, AccountantsCareer.com
-
-+ 2026 Feb — Aug   Trainee Software Engineer · B2B Infotech Pvt. Ltd.
-                   ShopAtB2B · OTP/auth hardening · RBAC staff access
-                   Merchant settlement & GST invoicing · Razorpay payouts · Flutter app
-
-+ 2022 — 2026      B.Tech, Computer Science (AI) · PSCMRCET
-```
-
-<br/>
+<img width="100%" src="./assets/metrics.svg" alt="Metrics: 6 live products, 9 projects, 16 public repos, 4 domains; tech used across projects: React 5, MongoDB 4, Spring Boot 3, TypeScript 3, Python 3, Node.js 2, FastAPI 2, Next.js 1"/>
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=lohith895&show_icons=true&theme=github_dark&hide_border=true&count_private=true&bg_color=0d1117&icon_color=58a6ff&title_color=e6edf3" alt="GitHub stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lohith895&layout=compact&theme=github_dark&hide_border=true&langs_count=8&bg_color=0d1117&title_color=e6edf3" alt="Top languages"/>
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=lohith895&theme=github-dark-blue&hide_border=true&background=0d1117" alt="GitHub streak"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=lohith895&show_icons=true&hide_border=true&count_private=true&bg_color=0b0f19&title_color=f778ba&icon_color=a371f7&text_color=c9d1d9&ring_color=a371f7" alt="GitHub stats"/>
+  <img width="49%" src="https://streak-stats.demolab.com?user=lohith895&hide_border=true&background=0b0f19&ring=a371f7&fire=f778ba&currStreakLabel=f778ba&sideLabels=c9d1d9&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e&stroke=30363d" alt="Streak"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=lohith895&bg_color=0b0f19&color=c9d1d9&line=a371f7&point=f778ba&area=true&area_color=a371f7&hide_border=true&title_color=f778ba&custom_title=Contribution%20activity" alt="Activity graph"/>
+</div>
+
+### 🧊 Contributions in 3D
+
+<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph"/>
+
+<br/>
+
+## 🧰 Arsenal
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,fastapi,python,ts,js,dart,react,nextjs,redux&theme=dark&perline=12" alt="Languages, backend and frontend"/><br/><br/>
+  <img src="https://skillicons.dev/icons?i=tailwind,vite,flutter,mongodb,postgres,prisma,supabase,firebase,aws,linux,nginx,vercel&theme=dark&perline=12" alt="Data, cloud and tooling"/><br/><br/>
+  <sub><code>+ Spring Security · WebSockets · PM2 · Playwright · YOLOv8 · TensorFlow · RAG / LLMs · Razorpay · WhatsApp API</code></sub>
 </div>
 
 <br/>
 
+## 🛰️ Career orbit
+
+```diff
++ 2026 Sep → now   Software Engineer · GNCS Private Limited
+                   Enterprise financial dashboard · live Tally (TDL) integration
+                   Also built: Stepway Trainings suite · GST Demo Portal · AccountantsCareer.com
+
++ 2026 Feb → Aug   Trainee Software Engineer · B2B Infotech Pvt. Ltd.
+                   ShopAtB2B · OTP/auth hardening · RBAC staff access
+                   Merchant settlement & GST invoicing · Razorpay payouts · Flutter app
+
++ 2022 → 2026      B.Tech, Computer Science (AI) · PSCMRCET
+```
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dist/github-snake-dark.svg"/>
+  <img width="100%" alt="Contribution snake" src="./dist/github-snake.svg"/>
+</picture>
+
 <div align="center">
 
-**Hiring for a Software Developer, Full-Stack or Backend role?** Let's talk →<br/>
-**[alohith-portfolio.vercel.app](https://alohith-portfolio.vercel.app/)**
+### Hiring for a Software Developer, Full-Stack or Backend role? Let's build something.
 
-<img src="https://komarev.com/ghpvc/?username=lohith895&style=flat&color=2f81f7&label=profile+views" alt="Profile views"/>
+<a href="https://alohith-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Resume_·_Projects_·_Contact-a371f7?style=for-the-badge&logo=rocket&logoColor=white" alt="Portfolio"/></a>
 
 </div>
 

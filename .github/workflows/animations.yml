@@ -1,0 +1,42 @@
+name: Generate profile animations
+
+on:
+  schedule:
+    - cron: "30 18 * * *"   # daily, 00:00 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "profile-3d-contrib/**"
+      - "dist/**"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 3D contribution graph
+        uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#f778ba&color_dots=#161b22,#2b1d4f,#4b2a8a,#7c4dd6,#a371f7
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A profile-3d-contrib dist
+          git diff --cached --quiet || git commit -m "chore: refresh profile animations"
+          git push

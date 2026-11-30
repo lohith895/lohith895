@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0f19"/><stop offset="1" stop-color="#160b2e"/></linearGradient>
+<linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#1f6feb"/><stop offset=".6" stop-color="#a371f7"/><stop offset="1" stop-color="#f778ba"/></linearGradient>
+<linearGradient id="bd" x1="0" x2="1"><stop offset="0" stop-color="#1f6feb"/><stop offset=".5" stop-color="#a371f7"/><stop offset="1" stop-color="#f778ba"/></linearGradient>
+<filter id="g" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="1" y="1" width="1198" height="468" rx="18" fill="url(#bg)" stroke="url(#bd)" stroke-width="2"/>
+<text x="40" y="52" font-family="JetBrains Mono,Fira Code,Consolas,Menlo,monospace" font-size="20" fill="#e6edf3" font-weight="700">$ ./dashboard --live</text>
+<circle cx="1140" cy="45" r="6" fill="#3fb950"><animate attributeName="opacity" values="1;.2;1" dur="1.4s" repeatCount="indefinite"/></circle>
+<text x="1124" y="51" text-anchor="end" font-family="JetBrains Mono,Fira Code,Consolas,Menlo,monospace" font-size="14" fill="#3fb950">LIVE</text>
+<circle cx="115" cy="160" r="52" fill="none" stroke="#21262d" stroke-width="10"/>
+<circle cx="115" cy="160" r="52" fill="none" stroke="#3fb950" stroke-width="10" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7" transform="rotate(-90 115 160)" filter="url(#g)"><animate attributeName="stroke-dashoffset" values="326.7;108.9;108.9;326.7" keyTimes="0;.2;.9;1" dur="8s" begin="0.0s" repeatCount="indefinite"/></circle>
+<text x="115" y="172" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="36" font-weight="800" fill="#e6edf3">6</text>
+<text x="115" y="242" text-anchor="middle" font-family="JetBrains Mono,Fira Code,Consolas,Menlo,monospace" font-size="13" fill="#8b949e" letter-spacing="1">LIVE PRODUCTS</text>
+<circle cx="345" cy="160" r="52" fill="none" stroke="#21262d" stroke-width="10"/>
+<circle cx="345" cy="160" r="52" fill="none" stroke="#58a6ff" stroke-width="10" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7" transform="rotate(-90 345 160)" filter="url(#g)"><animate attributeName="stroke-dashoffset" values="326.7;0.0;0.0;326.7" keyTimes="0;.2;.9;1" dur="8s" begin="0.25s" repeatCount="indefinite"/></circle>
+<text x="345" y="172" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="36" font-weight="800" fill="#e6edf3">9</text>
+<text x="345" y="242" text-anchor="middle" font-family="JetBrains Mono,Fira Code,Consolas,Menlo,monospace" font-size="13" fill="#8b949e" letter-spacing="1">PROJECTS BUILT</text>
+<circle cx="115" cy="335" r="52" fill="none" stroke="#21262d" stroke-width="10"/>
+<circle cx="115" cy="335" r="52" fill="none" stroke="#a371f7" stroke-width="10" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7" transform="rotate(-90 115 335)" filter="url(#g)"><animate attributeName="stroke-dashoffset" values="326.7;0.0;0.0;326.7" keyTimes="0;.2;.9;1" dur="8s" begin="0.5s" repeatCount="indefinite"/></circle>
+<text x="115" y="347" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="36" font-weight="800" fill="#e6edf3">16</text>
+<text x="115" y="417" text-anchor="middle" font-family="JetBrains Mono,Fira Code,Consolas,Menlo,monospace" font-size="13" fill="#8b949e" letter-spacing="1">PUBLIC REPOS</text>
+<circle cx="345" cy="335" r="52" fill="none" stroke="#21262d" stroke-width="10"/>
+<circle cx="345" cy="335" r="52" fill="none" stroke="#f778ba" stroke-width="10" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7" transform="rotate(-90 345 335)" filter="url(#g)"><animate attributeName="stroke-dashoffset" values="326.7;0.0;0.0;326.7" keyTimes="0;.2;.9;1" dur="8s" begin="0.75s" repeatCount="indefinite"/></circle>
+<text x="345" y="347" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="36" font-weight="800" fill="#e6edf3">4</text>
+<text x="345" y="417" text-anchor="middle" font-family="JetBrains Mono,Fira Code,Consolas,Menlo,monospace" font-size="13" fill="#8b949e" letter-spacing="1">DOMAINS</text>
+<line x1="500" y1="85" x2="500" y2="440" stroke="#30363d" stroke-dasharray="3 5"/>
+<text x="540" y="105" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Tech used across my 9 projects</text>
+<text x="656" y="145" text-anchor="end" font-family="JetBrains Mono,Fira Code,Consolas,Menlo,monospace" font-size="15" fill="#c9d1d9">React</text>
+<rect x="670" y="128" width="440" height="24" rx="6" fill="#161b22"/>
+<rect x="670" y="128" height="24" rx="6" fill="url(#bar)" width="0"><animate attributeName="width" values="0;440;440;0" keyTimes="0;.18;.9;1" dur="8s" begin="0.00s" repeatCount="indefinite" calcMode="spline" keySplines=".2 .8 .2 1;0 0 1 1;.5 0 .5 1"/></rect>
+<text x="1120" y="145" font-family="JetBrains Mono,Fira Code,Consolas,Menlo,monospace" font-size="14" fill="#f778ba" opacity="0">5<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.15;.2;.9;1" dur="8s" begin="0.00s" repeatCount="indefinite"/></text>
+<text x="656" y="183" text-anchor="end" font-family="JetBrains Mono,Fira Code,Consolas,Menlo,monospace" font-size="15" fill="#c9d1d9">MongoDB</text>
+<rect x="670" y="166" width="440" height="24" rx="6" fill="#161b22"/>
+<rect x="670" y="166" height="24" rx="6" fill="url(#bar)" width="0"><animate attributeName="width" values="0;352;352;0" keyTimes="0;.18;.9;1" dur="8s" begin="0.12s" repeatCount="indefinite" calcMode="spline" keySplines=".2 .8 .2 1;0 0 1 1;.5 0 .5 1"/></rect>
+<text x="1032" y="183" font-family="JetBrains Mono,Fira Code,Consolas,Menlo,monospace" font-size="14" fill="#f778ba" opacity="0">4<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.15;.2;.9;1" dur="8s" begin="0.12s" repeatCount="indefinite"/></text>
+<text x="656" y="221" text-anchor="end" font-family="JetBrains Mono,Fira Code,Consolas,Menlo,monospace" font-size="15" fill="#c9d1d9">Spring Boot</text>
+<rect x="670" y="204" width="440" height="24" rx="6" fill="#161b22"/>
+<rect x="670" y="204" height="24" rx="6" fill="url(#bar)" width="0"><animate attributeName="width" values="0;264;264;0" keyTimes="0;.18;.9;1" dur="8s" begin="0.24s" repeatCount="indefinite" calcMode="spline" keySplines=".2 .8 .2 1;0 0 1 1;.5 0 .5 1"/></rect>
+<text x="944" y="221" font-family="JetBrains Mono,Fira Code,Consolas,Menlo,monospace" font-size="14" fill="#f778ba" opacity="0">3<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.15;.2;.9;1" dur="8s" begin="0.24s" repeatCount="indefinite"/></text>
+<text x="656" y="259" text-anchor="end" font-family="JetBrains Mono,Fira Code,Consolas,Menlo,monospace" font-size="15" fill="#c9d1d9">TypeScript</text>
+<rect x="670" y="242" width="440" height="24" rx="6" fill="#161b22"/>
+<rect x="670" y="242" height="24" rx="6" fill="url(#bar)" width="0"><animate attributeName="width" values="0;264;264;0" keyTimes="0;.18;.9;1" dur="8s" begin="0.36s" repeatCount="indefinite" calcMode="spline" keySplines=".2 .8 .2 1;0 0 1 1;.5 0 .5 1"/></rect>
+<text x="944" y="259" font-family="JetBrains Mono,Fira Code,Consolas,Menlo,monospace" font-size="14" fill="#f778ba" opacity="0">3<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.15;.2;.9;1" dur="8s" begin="0.36s" repeatCount="indefinite"/></text>
+<text x="656" y="297" text-anchor="end" font-family="JetBrains Mono,Fira Code,Consolas,Menlo,monospace" font-size="15" fill="#c9d1d9">Python</text>
+<rect x="670" y="280" width="440" height="24" rx="6" fill="#161b22"/>
+<rect x="670" y="280" height="24" rx="6" fill="url(#bar)" width="0"><animate attributeName="width" values="0;264;264;0" keyTimes="0;.18;.9;1" dur="8s" begin="0.48s" repeatCount="indefinite" calcMode="spline" keySplines=".2 .8 .2 1;0 0 1 1;.5 0 .5 1"/></rect>
+<text x="944" y="297" font-family="JetBrains Mono,Fira Code,Consolas,Menlo,monospace" font-size="14" fill="#f778ba" opacity="0">3<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.15;.2;.9;1" dur="8s" begin="0.48s" repeatCount="indefinite"/></text>
+<text x="656" y="335" text-anchor="end" font-family="JetBrains Mono,Fira Code,Consolas,Menlo,monospace" font-size="15" fill="#c9d1d9">Node.js</text>
+<rect x="670" y="318" width="440" height="24" rx="6" fill="#161b22"/>
+<rect x="670" y="318" height="24" rx="6" fill="url(#bar)" width="0"><animate attributeName="width" values="0;176;176;0" keyTimes="0;.18;.9;1" dur="8s" begin="0.60s" repeatCount="indefinite" calcMode="spline" keySplines=".2 .8 .2 1;0 0 1 1;.5 0 .5 1"/></rect>
+<text x="856" y="335" font-family="JetBrains Mono,Fira Code,Consolas,Menlo,monospace" font-size="14" fill="#f778ba" opacity="0">2<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.15;.2;.9;1" dur="8s" begin="0.60s" repeatCount="indefinite"/></text>
+<text x="656" y="373" text-anchor="end" font-family="JetBrains Mono,Fira Code,Consolas,Menlo,monospace" font-size="15" fill="#c9d1d9">FastAPI</text>
+<rect x="670" y="356" width="440" height="24" rx="6" fill="#161b22"/>
+<rect x="670" y="356" height="24" rx="6" fill="url(#bar)" width="0"><animate attributeName="width" values="0;176;176;0" keyTimes="0;.18;.9;1" dur="8s" begin="0.72s" repeatCount="indefinite" calcMode="spline" keySplines=".2 .8 .2 1;0 0 1 1;.5 0 .5 1"/></rect>
+<text x="856" y="373" font-family="JetBrains Mono,Fira Code,Consolas,Menlo,monospace" font-size="14" fill="#f778ba" opacity="0">2<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.15;.2;.9;1" dur="8s" begin="0.72s" repeatCount="indefinite"/></text>
+<text x="656" y="411" text-anchor="end" font-family="JetBrains Mono,Fira Code,Consolas,Menlo,monospace" font-size="15" fill="#c9d1d9">Next.js</text>
+<rect x="670" y="394" width="440" height="24" rx="6" fill="#161b22"/>
+<rect x="670" y="394" height="24" rx="6" fill="url(#bar)" width="0"><animate attributeName="width" values="0;88;88;0" keyTimes="0;.18;.9;1" dur="8s" begin="0.84s" repeatCount="indefinite" calcMode="spline" keySplines=".2 .8 .2 1;0 0 1 1;.5 0 .5 1"/></rect>
+<text x="768" y="411" font-family="JetBrains Mono,Fira Code,Consolas,Menlo,monospace" font-size="14" fill="#f778ba" opacity="0">1<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.15;.2;.9;1" dur="8s" begin="0.84s" repeatCount="indefinite"/></text>
+<text x="540" y="440" font-family="JetBrains Mono,Fira Code,Consolas,Menlo,monospace" font-size="12" fill="#6e7681">count = projects in my portfolio that use the technology</text>
+</svg>
