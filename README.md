@@ -16,6 +16,17 @@
 
 <br/>
 
+## 🚧 Currently building
+
+### 💎 Ridhira Gold & Diamonds <sub>· jewellery e-commerce · launching at ridhiragold.com</sub>
+Full jewellery store with prices driven by the day's gold rate (BIS purity × weight + making + stones + GST). **Virtual Jewellery Studio** — 360° 3D viewer and live camera AR try-on for rings, bangles, bracelets, earrings and necklaces using MediaPipe hand/face tracking. Razorpay checkout with GST invoices and PDF receipts, Firebase auth (email, Google, phone OTP), and a separate admin console with RBAC, TOTP step-up, audit logs, media and 3D-model processing pipelines.
+
+`Next.js 16` `React 19` `Three.js` `MediaPipe` `NestJS 12` `Prisma 7` `PostgreSQL` `Redis` `BullMQ` `Razorpay`
+
+<sub>Private repos — storefront/admin (`ridhira-web`) and API (`ridhira-api`)</sub>
+
+<br/>
+
 ## 🚀 Shipped to production
 
 <table>
@@ -134,6 +145,7 @@ Animated portfolio with resume and projects.
 <div align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,fastapi,python,ts,js,dart,react,nextjs,redux&theme=dark&perline=12" alt="Languages, backend and frontend"/><br/><br/>
   <img src="https://skillicons.dev/icons?i=tailwind,vite,flutter,mongodb,postgres,prisma,supabase,firebase,aws,linux,nginx,vercel&theme=dark&perline=12" alt="Data, cloud and tooling"/><br/><br/>
+  <img src="https://skillicons.dev/icons?i=nestjs,redis,threejs,docker,githubactions&theme=dark&perline=12" alt="NestJS, Redis, Three.js, Docker, GitHub Actions"/><br/><br/>
   <sub><code>+ Spring Security · WebSockets · PM2 · Playwright · YOLOv8 · TensorFlow · RAG / LLMs · Razorpay · WhatsApp API</code></sub>
 </div>
 
